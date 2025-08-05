@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nihal Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Remix Icon CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-black text-white scroll-smooth">
+
+  <!-- Header -->
+   <header class="fixed top-0 left-0 right-0 bg-black/95 backdrop-blur-sm z-50 border-b border-gray-800">
+    <nav class="px-6 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-white font-['Pacifico']">nihal</div>
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-300 hover:text-white">Home</a>
+        <a href="C:\Users\nihal\Desktop\HTML\portfolio\components\About.html" class="text-gray-300 hover:text-white">About</a>
+        <a href="#projects" class="text-gray-300 hover:text-white">Projects</a>
+        <a href="#contact" class="text-gray-300 hover:text-white">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section 
+    class="min-h-screen flex items-center justify-center px-6 relative"
+    style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20creative%20workspace%20with%20designer%20tools%2C%20artistic%20environment%2C%20dark%20ambient%20lighting%2C%20professional%20studio%20setup%2C%20minimalist%20design%20elements%2C%20contemporary%20creative%20space%2C%20inspiring%20atmosphere%2C%20geometric%20patterns%2C%20subtle%20gradients&width=1920&height=1080&seq=hero-bg&orientation=landscape'); background-size: cover; background-position: center; background-repeat: no-repeat;"
+  >
+    <div class="absolute inset-0 bg-gradient-to-br from-black/80 via-gray-900/70 to-black/90"></div>
+    
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center relative z-10">
+      <!-- Text Content -->
+      <div class="text-center lg:text-left">
+        <h1 class="text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+          Hi, I'm <span class="text-purple-400">Nihal</span>
+        </h1>
+        <h2 class="text-2xl lg:text-3xl text-gray-300 mb-6 font-light">
+          Graphic Designer
+        </h2>
+        <p class="text-lg text-gray-400 mb-8 leading-relaxed max-w-md mx-auto lg:mx-0">
+          Creating meaningful designs that tell stories and bring ideas to life through visual communication.
+        </p>
+        <a href="#projects" class="inline-flex items-center px-8 py-4 bg-purple-600 text-white rounded-full hover:bg-purple-700 transition-all duration-300 transform hover:scale-105 whitespace-nowrap">
+          Explore My Work
+          <i class="ri-arrow-right-line ml-2 w-5 h-5 flex items-center justify-center"></i>
+        </a>
+      </div>
+
+      <!-- Image Section -->
+      <div class="flex justify-center lg:justify-end">
+        <div class="relative">
+          <div class="w-80 h-80 rounded-full overflow-hidden shadow-2xl border-4 border-gray-800">
+            <img 
+              src="https://static.readdy.ai/image/1d511904530a539d488668e617b57282/5033a218c3c3112a1bf39a77ecb1e20c.jfif"
+              alt="Nihal - Graphic Designer"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-white mb-4">About Me</h2>
+        <p class="text-lg text-gray-400 max-w-2xl mx-auto">
+          Passionate about creating visual stories that connect with people and make lasting impressions.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Image Section -->
+        <div class="order-2 lg:order-1">
+          <div class="bg-gradient-to-br from-gray-800 to-black rounded-2xl p-8">
+            <img 
+              src="https://readdy.ai/api/search-image?query=Professional%20young%20graphic%20designer%20working%20at%20modern%20clean%20workspace%20with%20design%20tools%2C%20creative%20studio%20environment%2C%20natural%20lighting%2C%20minimalist%20setup%2C%20contemporary%20office%20space%2C%20focused%20and%20inspired%20atmosphere&width=600&height=600&seq=about-workspace&orientation=squarish"
+              alt="Nihal working in creative studio"
+              class="w-full h-80 object-cover object-top rounded-xl shadow-lg" />
+          </div>
+        </div>
+
+        <!-- Text Content -->
+        <div class="order-1 lg:order-2">
+          <h3 class="text-2xl font-bold text-white mb-6">
+            Creating Visual Stories That Matter
+          </h3>
+          <p class="text-gray-400 mb-8 leading-relaxed">
+            I'm a passionate graphic designer with a keen eye for detail and a love for creating meaningful visual experiences. My approach combines strategic thinking with creative execution to deliver designs that not only look great but also communicate effectively with the target audience.
+          </p>
+          <p class="text-gray-400 mb-8 leading-relaxed">
+            With expertise in both digital and print media, I help brands and individuals tell their stories through compelling visual design that resonates with their audience and achieves their goals.
+          </p>
+
+          <!-- Core Skills -->
+          <div class="mb-8">
+            <h4 class="text-lg font-semibold text-white mb-4">Core Skills</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-purple-900 text-purple-300 rounded-full text-sm font-medium">Brand Identity</span>
+              <span class="px-3 py-1 bg-purple-900 text-purple-300 rounded-full text-sm font-medium">Logo Design</span>
+              <span class="px-3 py-1 bg-purple-900 text-purple-300 rounded-full text-sm font-medium">Poster Design</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="text-lg font-semibold text-white mb-4">Design Tools</h4>
+            <div class="flex gap-4">
+              <div class="flex items-center gap-2 px-4 py-2 bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors cursor-pointer">
+                <i class="ri-focus-3-line text-purple-400 w-5 h-5 flex items-center justify-center"></i>
+                <span class="text-gray-300 text-sm font-medium whitespace-nowrap">Adobe Illustrator</span>
+              </div>
+              <div class="flex items-center gap-2 px-4 py-2 bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors cursor-pointer">
+                <i class="ri-image-edit-line text-purple-400 w-5 h-5 flex items-center justify-center"></i>
+                <span class="text-gray-300 text-sm font-medium whitespace-nowrap">Adobe Photoshop</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+   <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-black">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-white mb-4">Featured Projects</h2>
+        <p class="text-lg text-gray-400 max-w-2xl mx-auto">
+          A selection of my recent work showcasing creativity, strategy, and attention to detail.
+        </p>
+      </div>
+
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+
+      <div class="text-center mt-12">
+        <button class="px-8 py-4 bg-purple-600 text-white rounded-full hover:bg-purple-700 transition-all duration-300 transform hover:scale-105">
+          View All Projects
+          <i class="ri-arrow-right-line ml-2 w-5 h-5 inline-flex items-center justify-center"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="project-modal" class="fixed inset-0 bg-black/90 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-gray-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-gray-800 relative">
+      <button id="close-modal" class="absolute top-4 right-4 w-10 h-10 bg-gray-800 hover:bg-gray-700 rounded-full flex items-center justify-center transition-colors cursor-pointer z-10">
+        <i class="ri-close-line text-white text-xl w-6 h-6 flex items-center justify-center"></i>
+      </button>
+      <div class="p-9">
+        <div class="mb-6">
+          <img id="modal-image" src="" alt="" class="w-full h-64 md:h-80 object-cover object-top rounded-xl" />
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="md:col-span-2">
+            <div class="mb-4">
+              <span id="modal-category" class="text-xs font-medium text-purple-400 bg-purple-900 px-2 py-1 rounded-full"></span>
+            </div>
+            <h2 id="modal-title" class="text-3xl font-bold text-white mb-4"></h2>
+            <p id="modal-details" class="text-gray-350 leading-relaxed mb-6"></p>
+            <div class="mb-6">
+              <h3 class="text-lg font-semibold text-white mb-3">Technologies Used</h3>
+              <div id="modal-techs" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+          <div class="md:col-span-1">
+            <div class="bg-gray-800 rounded-xl p-6 border border-gray-700">
+              <h3 class="text-lg font-semibold text-white mb-4">Project Details</h3>
+              <div class="space-y-4">
+                <div>
+                  <h4 class="text-sm font-medium text-gray-400 mb-1">Year</h4>
+                  <p id="modal-year" class="text-white"></p>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-400 mb-1">Category</h4>
+                  <p id="modal-cat-detail" class="text-white"></p>
+                </div>
+                <div>
+                  <h4 class="text-sm font-medium text-gray-400 mb-1">Status</h4>
+                  <p class="text-green-400">Completed</p>
+                </div>
+              </div>
+              <div class="mt-6 pt-6 border-t border-gray-700">
+                <button id="close-modal-btn" class="w-full px-4 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors cursor-pointer">
+                  Close Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const projects = [
+    {
+      title: 'Prime Volleyball Season 3',
+      description: 'Dynamic sports branding design featuring bold typography and energetic composition for professional volleyball league promotion.',
+      image: 'https://static.readdy.ai/image/1d511904530a539d488668e617b57282/1fdf8d69b54adf8010fd533c5391034f.jfif',
+      category: 'Sports Branding',
+      details: 'This comprehensive sports branding project showcased dynamic visual identity for a professional volleyball league...',
+      technologies: ['Adobe Illustrator', 'Adobe Photoshop'],
+      year: '2024'
+    },
+    
+    {
+      title: 'Pattaru Madam Restaurant Brand Identity',
+      description: 'Complete brand identity system for a restaurant featuring distinctive fork logo, comprehensive brand guidelines...',
+      image: 'https://static.readdy.ai/image/1d511904530a539d488668e617b57282/455e6394686b188d0fdfb13875eb51ba.jfif',
+      category: 'Brand Identity',
+      details: 'A comprehensive restaurant brand identity project for Pattaru Madam, featuring a distinctive red fork logo...',
+      technologies: ['Adobe Illustrator', 'Adobe Photoshop', 'Adobe InDesign'],
+      year: '2024'
+    },
+    {
+      title: 'Logo Design Collection',
+      description: 'Diverse logo designs spanning various industries, each crafted with unique personality and memorable impact.',
+      image: 'https://static.readdy.ai/image/1d511904530a539d488668e617b57282/c18fba101f4d44c5e2722de2004e9d7b.jfif',
+      category: 'Logo Design',
+      details: 'A curated collection of logo designs created for clients across different industries...',
+      technologies: ['Adobe Illustrator', 'Adobe Photoshop'],
+      year: '2023'
+    },
+    {
+      title: 'Creative Poster Series',
+      description: 'Eye-catching poster designs featuring bold typography and vibrant color schemes for various campaigns.',
+      image: 'https://readdy.ai/api/search-image?query=Creative%20poster%20design%20series%20with%20bold%20typography%2C%20vibrant%20colors%2C%20artistic%20layout%2C%20modern%20graphic%20design%2C%20eye-catching%20visual%20hierarchy%2C%20contemporary%20art%20style%2C%20professional%20presentation&width=600&height=400&seq=poster-series-new&orientation=landscape',
+      category: 'Print Design',
+      details: 'An experimental poster series exploring the relationship between typography, color, and visual hierarchy...',
+      technologies: ['Adobe InDesign', 'Adobe Illustrator', 'Adobe Photoshop'],
+      year: '2023'
+    },
+    {
+      title: 'Visual Identity Systems',
+      description: 'Comprehensive visual identity systems that create cohesive brand experiences across all touchpoints.',
+      image: 'https://static.readdy.ai/image/1d511904530a539d488668e617b57282/4a7a783adfb06a42d118b35ddcf11086.jfif',
+      category: 'Brand Systems',
+      details: 'Complete visual identity systems including comprehensive brand guidelines, color systems...',
+      technologies: ['Adobe Illustrator', 'Adobe InDesign', 'Figma'],
+      year: '2024'
+    }
+  ];
+
+  const grid = document.getElementById('projects-grid');
+  const modal = document.getElementById('project-modal');
+  const closeModal = () => {
+    modal.classList.add('hidden');
+    document.body.style.overflow = 'unset';
+  };
+
+  document.getElementById('close-modal').onclick = closeModal;
+  document.getElementById('close-modal-btn').onclick = closeModal;
+  modal.onclick = (e) => {
+    if (e.target === modal) closeModal();
+  };
+
+  const openModal = (project) => {
+    document.getElementById('modal-image').src = project.image;
+    document.getElementById('modal-title').textContent = project.title;
+    document.getElementById('modal-category').textContent = project.category;
+    document.getElementById('modal-cat-detail').textContent = project.category;
+    document.getElementById('modal-details').textContent = project.details;
+    document.getElementById('modal-year').textContent = project.year;
+
+    const techsContainer = document.getElementById('modal-techs');
+    techsContainer.innerHTML = '';
+    project.technologies.forEach(tech => {
+      const span = document.createElement('span');
+      span.className = 'px-3 py-1 bg-gray-800 text-gray-300 rounded-full text-sm border border-gray-700';
+      span.textContent = tech;
+      techsContainer.appendChild(span);
+    });
+
+    modal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  };
+
+  projects.forEach((project, i) => {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'group cursor-pointer';
+    wrapper.innerHTML = `
+      <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-800">
+        <div class="relative overflow-hidden">
+          <img src="${project.image}" alt="${project.title}" class="w-full h-64 object-cover object-top transition-transform duration-500 group-hover:scale-110"/>
+          <div class="absolute inset-0 bg-purple-600/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+            <button class="px-6 py-3 bg-white text-purple-600 rounded-full font-medium hover:bg-gray-100 transition-colors" onclick="event.stopPropagation(); openModal(projects[${i}])">
+              View Project
+              <i class="ri-external-link-line ml-2 w-4 h-4 inline-flex items-center justify-center"></i>
+            </button>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-medium text-purple-400 bg-purple-900 px-2 py-1 rounded-full">${project.category}</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">${project.title}</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">${project.description}</p>
+        </div>
+      </div>
+    `;
+    wrapper.onclick = () => openModal(project);
+    grid.appendChild(wrapper);
+  });
+</script>
+  
+
+ <section id="contact" class="py-20 px-6 bg-gray-900">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-white mb-4">Let's Work Together</h2>
+      <p class="text-lg text-gray-400 max-w-2xl mx-auto">
+        Have a project in mind? I'd love to hear about it. Let's create something amazing together.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-12">
+      
+      <!-- Contact Form -->
+      <div class="lg:col-span-2">
+        <form class="space-y-6" id="contact-form">
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="w-full px-4 py-3 border border-gray-700 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-colors text-sm bg-gray-800 text-white"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="w-full px-4 py-3 border border-gray-700 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-colors text-sm bg-gray-800 text-white"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              class="w-full px-4 py-3 border border-gray-700 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-colors text-sm bg-gray-800 text-white"
+              placeholder="What's this about?"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              maxlength="500"
+              class="w-full px-4 py-3 border border-gray-700 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-colors text-sm resize-none bg-gray-800 text-white"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+            <p class="text-xs text-gray-500 mt-1">0/500 characters</p>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-4 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-all duration-300 transform hover:scale-105 whitespace-nowrap cursor-pointer flex items-center justify-center"
+          >
+            Send Message
+            <i class="ri-send-plane-fill ml-2 w-5 h-5 flex items-center justify-center"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact Info + Socials -->
+      <div class="lg:col-span-1">
+        <div class="bg-gray-800 rounded-2xl p-8 border border-gray-700">
+          <h3 class="text-xl font-bold text-white mb-6">Get In Touch</h3>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-purple-900 rounded-lg flex items-center justify-center">
+                <i class="ri-mail-line text-purple-400 w-5 h-5 flex items-center justify-center"></i>
+              </div>
+              <div>
+                <h4 class="font-medium text-white">Email</h4>
+                <p class="text-gray-400 text-sm">nihalnn753@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-purple-900 rounded-lg flex items-center justify-center">
+                <i class="ri-phone-line text-purple-400 w-5 h-5 flex items-center justify-center"></i>
+              </div>
+              <div>
+                <h4 class="font-medium text-white">Phone</h4>
+                <p class="text-gray-400 text-sm">+91 (555) 123-4567</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-purple-900 rounded-lg flex items-center justify-center">
+                <i class="ri-map-pin-line text-purple-400 w-5 h-5 flex items-center justify-center"></i>
+              </div>
+              <div>
+                <h4 class="font-medium text-white">Location</h4>
+                <p class="text-gray-400 text-sm">Kochi, Kerala</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-8 border-t border-gray-700">
+            <h4 class="font-medium text-white mb-4">Follow Me</h4>
+            <div class="flex gap-3">
+              <a href="#" class="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center text-gray-400 hover:text-blue-400 transition-all duration-300 hover:scale-110 shadow-sm border border-gray-700">
+                <i class="ri-linkedin-fill w-5 h-5 flex items-center justify-center"></i>
+              </a>
+              <a href="#" class="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center text-gray-400 hover:text-pink-400 transition-all duration-300 hover:scale-110 shadow-sm border border-gray-700">
+                <i class="ri-dribbble-fill w-5 h-5 flex items-center justify-center"></i>
+              </a>
+              <a href="#" class="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center text-gray-400 hover:text-purple-400 transition-all duration-300 hover:scale-110 shadow-sm border border-gray-700">
+                <i class="ri-instagram-fill w-5 h-5 flex items-center justify-center"></i>
+              </a>
+              <a href="#" class="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center text-gray-400 hover:text-blue-400 transition-all duration-300 hover:scale-110 shadow-sm border border-gray-700">
+                <i class="ri-behance-fill w-5 h-5 flex items-center justify-center"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-12 px-6 text-center">
+    <div class="text-3xl font-['Pacifico'] text-white mb-4">nihal</div>
+    <p class="text-gray-400 mb-6 max-w-md mx-auto">Passionate graphic designer creating meaningful visual experiences that tell stories and connect with audiences.</p>
+    <div class="text-gray-500 text-sm">&copy; 2024 Nihal. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
